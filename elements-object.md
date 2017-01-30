@@ -1,0 +1,19 @@
+# Elements: object
+## Definition
+    {
+        "image": "images/foobar.png", //for 2d-frontends
+        "model": "models/foobar.obj", //for 3d-frontends
+        "size": 1.5,                  //factor of the original size
+        "x": 0.5,                     //0 = container center, -1 = left container border, 1 = right container border
+        "y": 0.5,                     //0 = container center, -1 = top container border, 1 = bottom container border
+        "rotation": 90                //in degree
+    }
+
+## Events
+_default events_
+
+## Methods
+_none_
+
+## Can be attached to
+All containers
