@@ -13,6 +13,7 @@ There are different types:
 ## Definition
     {
         "id": "matrixContainer_1",
+        "parent_id": "roundTableContainer_1_playerContainer_0",
         "tileSize": 5,
         "tileForm": "square" //square, hexagonal, triangular
     }
@@ -27,4 +28,7 @@ There are different types:
 _none_
 
 ## Can be attached to
-_none_
+[roundTableContainer.centerContainer](elements-roundTableContainer)  
+[roundTableContainer.playerContainer](elements-roundTableContainer)  
+[splittedRowContainer](elements-splittedRowContainer)  
+[splittedColumnContainer](elements-splittedColumnContainer)  
