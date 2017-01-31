@@ -1,4 +1,7 @@
 # Elements: object
+## Description
+If you want to display some kind of non-interactive object, you can use this element. It just displays an image (or model in 3d-frontends).
+
 ## Definition
     {
         "image": "images/foobar.png", //for 2d-frontends
