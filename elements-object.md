@@ -16,4 +16,7 @@
 _none_
 
 ## Can be attached to
-All containers
+[roundTableContainer](elements-roundTableContainer)  
+[splittedRowContainer](elements-splittedRowContainer)  
+[splittedColumnContainer](elements-splittedColumnContainer)  
+[board](elements-board)  
