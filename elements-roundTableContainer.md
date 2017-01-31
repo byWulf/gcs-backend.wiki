@@ -10,7 +10,7 @@ It also displays the own playerContainer at the bottom, no matter what index the
 
 ## Definition
     {
-        "id": "object_1",
+        "id": "roundTableContainer_1",
         "playerCount": 5
     }
 
