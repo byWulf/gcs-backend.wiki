@@ -4,6 +4,7 @@ If you want to display some kind of non-interactive object, you can use this ele
 
 ## Definition
     {
+        "id": "object_1",
         "image": "images/foobar.png", //for 2d-frontends
         "model": "models/foobar.obj", //for 3d-frontends
         "size": 1.5,                  //factor of the original size
