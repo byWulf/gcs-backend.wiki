@@ -10,7 +10,7 @@
     }
 
 ## Events
-_default events_
+[default events](elements-default-events)
 
 ## Methods
 _none_
