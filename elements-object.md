@@ -10,13 +10,13 @@
     }
 
 ## Events
-[default events](elements-default-events)
+* [default events](elements-default-events)
 
 ## Methods
 _none_
 
 ## Can be attached to
-[roundTableContainer](elements-roundTableContainer)  
-[splittedRowContainer](elements-splittedRowContainer)  
-[splittedColumnContainer](elements-splittedColumnContainer)  
-[board](elements-board)  
+* [roundTableContainer](elements-roundTableContainer)  
+* [splittedRowContainer](elements-splittedRowContainer)  
+* [splittedColumnContainer](elements-splittedColumnContainer)  
+* [board](elements-board)  
