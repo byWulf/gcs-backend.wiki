@@ -8,8 +8,8 @@ It arranges the playerContainers automatically according to the player count (so
 
 It also displays the own playerContainer at the bottom, no matter what index the player has.
 
-If you want to attach elements to the centerContainer, use as `"parent_id"` the id of this element + "_centerContainer".  
-If you want to attach elements to a playerContainer, use as `"parent_id"` the id of this element + "_playerContainer_0", where 0 is the index of the player.
+If you want to attach elements to the centerContainer, use as `"parent_id"` the id of this element + "_centerContainer" (f.e. `"parent_id": "roundTableContainer_1_centerContainer"`).  
+If you want to attach elements to a playerContainer, use as `"parent_id"` the id of this element + "_playerContainer_0", where 0 is the index of the player (f.e. `"parent_id": "roundTableContainer_1_playerContainer_0"`).
 
 ## Definition
     {
