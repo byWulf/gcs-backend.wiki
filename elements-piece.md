@@ -1,0 +1,20 @@
+# Elements: piece
+## Description
+TODO
+
+## Definition
+    {
+        "id": "piece_1",
+        "parent_id": "pieceContainer_1_12",
+        "image": "images/piece.png",
+        "model": "models/piece.pbj"
+    }
+
+## Events
+* [default events](elements-default-events)
+
+## Methods
+_none_
+
+## Can be attached to
+* [pieceContainer](elements-pieceContainer)  
