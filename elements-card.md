@@ -5,7 +5,8 @@ TODO
 ## Definition
     {
         "id": "object_1",
-        "parent_id": "board_0",
+        "parent_id": "cardFan_0",
+        "order": 5, //cards in the container will be ordered by this value (highest is the topmost / rightmost card)
         "frontImage": "images/foobar.png", 
         "backImage": "images/card.png", 
         "side": "front",              //front, back
