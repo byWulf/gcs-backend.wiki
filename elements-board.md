@@ -10,7 +10,7 @@ This symbolizes a game board with a background image.
     }
 
 ## Events
-* [default events](elements-default-events)
+* [default events](events-elements-default)
 
 ## Methods
 _none_
