@@ -10,7 +10,7 @@ If you want to attach elements to the centerContainer, use "centerContainer" as 
 _none_
 
 ## Events
-* [default events](elements-default-events)
+_none_
 
 ## Methods
 _none_
