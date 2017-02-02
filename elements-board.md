@@ -16,6 +16,7 @@ This symbolizes a game board with a background image.
 _none_
 
 ## Can be attached to
-* [roundTableContainer](elements-roundTableContainer)  
+* [centerContainer](elements-centerContainer)  
+* [playerContainer](elements-playerContainer)  
 * [splittedRowContainer](elements-splittedRowContainer)  
 * [splittedColumnContainer](elements-splittedColumnContainer)  
