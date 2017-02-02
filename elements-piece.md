@@ -11,7 +11,7 @@ TODO
     }
 
 ## Events
-* [default events](elements-default-events)
+* [default events](events-elements-default)
 
 ## Methods
 _none_
