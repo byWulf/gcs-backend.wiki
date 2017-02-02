@@ -12,7 +12,7 @@ If you want to attach elements to the packageContainer, use "packageContainer" a
 _none_
 
 ## Events
-* [default events](elements-default-events)
+_none_
 
 ## Methods
 _none_
