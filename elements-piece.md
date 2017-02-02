@@ -17,4 +17,5 @@ TODO
 _none_
 
 ## Can be attached to
+* [packageContainer](elements-packageContainer)  
 * [pieceContainer](elements-pieceContainer)  
