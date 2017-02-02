@@ -15,13 +15,15 @@ If you want to display some kind of non-interactive object, you can use this ele
     }
 
 ## Events
-* [default events](elements-default-events)
+* [default events](events-elements-default)
 
 ## Methods
 _none_
 
 ## Can be attached to
-* [roundTableContainer](elements-roundTableContainer)  
+* [centerContainer](elements-centerContainer)  
+* [playerContainer](elements-playerContainer)  
+* [packageContainer](elements-packageContainer)  
 * [splittedRowContainer](elements-splittedRowContainer)  
 * [splittedColumnContainer](elements-splittedColumnContainer)  
 * [board](elements-board)  
