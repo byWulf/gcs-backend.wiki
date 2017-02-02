@@ -28,7 +28,7 @@ There are different types:
 _none_
 
 ## Can be attached to
-[roundTableContainer.centerContainer](elements-roundTableContainer)  
-[roundTableContainer.playerContainer](elements-roundTableContainer)  
+[centerContainer](elements-centerContainer)  
+[playerContainer](elements-playerContainer)  
 [splittedRowContainer](elements-splittedRowContainer)  
 [splittedColumnContainer](elements-splittedColumnContainer)  
