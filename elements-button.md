@@ -26,5 +26,4 @@ Use this for many game interactions (f.e. "I'm done with my turn").
 * [centerContainer](elements-centerContainer)  
 * [playerContainer](elements-playerContainer)  
 * [packageContainer](elements-packageContainer)  
-* [splittedRowContainer](elements-splittedRowContainer)  
-* [splittedColumnContainer](elements-splittedColumnContainer)  
+* [splittedContainer](elements-splittedContainer)  
