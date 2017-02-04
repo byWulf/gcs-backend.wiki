@@ -1,6 +1,6 @@
 # Elements: dice
 ## Description
-Folgende Würfelformen sind bisher implementiert:
+The following forms are currently implemented:
 ### coin
 2 sides
 
