@@ -1,6 +1,6 @@
 # Elements: object
 ## Description
-If you want to display some kind of non-interactive object, you can use this element. It just displays an image (or model in 3d-frontends).
+Use this for many game interactions (f.e. "I'm done with my turn").
 
 ## Definition
     {
@@ -18,7 +18,7 @@ If you want to display some kind of non-interactive object, you can use this ele
 * [default events](events-elements-default)
 
 ## Methods
-* button.clicked: When the button is clicked, this event is emitted to the game, so it can react to this action (f.e. "I'm done with my turn")
+* button.clicked
 
 ## Can be attached to
 * [centerContainer](elements-centerContainer)  
