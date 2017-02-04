@@ -24,3 +24,9 @@ _none_
 
 ## Can be attached to
 * [board](elements-board)  
+* [tile](elements-tile)  
+* [card](elements-card)  
+* [centerContainer](elements-centerContainer)  
+* [playerContainer](elements-playerContainer)  
+* [splittedRowContainer](elements-splittedRowContainer)  
+* [splittedColumnContainer](elements-splittedColumnContainer)  
