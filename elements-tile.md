@@ -13,14 +13,19 @@ TODO
         "side": "front",              //front, back
         "frontVisibleFor": [0,1,3],   //player indizes, who may knwo the front side (otherwise
                                       //won't be transfered to the frontend)
-        "rotation": 90
+        "rotation": 90,
+        "canBeAttachedTo": [{
+            "containerId": "matrixContainer_1_-2_4",  //matrixContainerId_x_y
+            "rotations": [0, 90, 270],                //only in these rotations it may be dropped
+            "byPlayers": [0]                          //playerIndices who may move this piece
+        }, ...]
     }
 
 ## Events
 * [default events](events-elements-default)
 
 ## Methods
-_none_
+* tile.drop (containerId, x, y, rotation)
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)
