@@ -43,9 +43,10 @@ The following forms are currently implemented:
 
 ## Events
 * [default events](events-elements-default)
+* dice.rolled (fromSide, toSide, duration)
 
 ## Methods
-* dice.roll (fromSide, toSide, duration)
+* dice.roll
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)  
