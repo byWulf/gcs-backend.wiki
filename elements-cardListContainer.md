@@ -1,6 +1,6 @@
 # Elements: cardListContainer
 ## Description
-A flat list of cards lying on the table.
+A flat list of cards lying on the table. All included cards are shown to all players.
 
 ## Definition
     {
