@@ -4,12 +4,16 @@ TODO
 
 ## Definition
     {
-        "id": "piece_1",             //Use any id for identification
+        "id": "piece_1",                           //Use any id for identification
         "type": "piece",
         "version": "1.0.0",
-        "parent_id": "pieceContainer_1_12",
+        "parent_id": "pieceContainer_1_12",        //containerId_positionIndex
         "image": "images/piece.png",
-        "model": "models/piece.pbj"
+        "model": "models/piece.pbj",
+        "canBeAttachedTo": [{
+            "containerId": "pieceContainer_1_11",  //containerId_positionIndex
+            "byPlayers": [0]                       //playerIndices who may move this piece
+        ]
     }
 
 ## Events
