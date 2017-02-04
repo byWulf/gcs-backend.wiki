@@ -1,6 +1,6 @@
 # Elements: cardStackContainer
 ## Description
-A stack of cards in different appearances:
+A stack of cards in different appearances. You can define, if the cards should lie down upside down (the players will not know the cards) or upside up (the players will know the cards and the order).
 ### ordered
 Cards will be displayed in a clean stack.
 
@@ -8,7 +8,7 @@ Cards will be displayed in a clean stack.
 Cards will be displayed with little position differences.
 
 ### random
-Cards will be displayed shattered (f.e. discard stack).
+Cards will be displayed shattered (f.e. discard stack). 
 
 ## Definition
     {
@@ -16,7 +16,8 @@ Cards will be displayed shattered (f.e. discard stack).
         "type": "cardStackContainer",
         "version": "1.0.0",
         "parent_id": "centerContainer",
-        "type": "ordered"
+        "type": "ordered",
+        "side": "back"                            //"back", "front"
     }
 
 ## Events
