@@ -4,7 +4,9 @@ TODO
 
 ## Definition
     {
-        "id": "piece_1",
+        "id": "piece_1",             //Use any id for identification
+        "type": "piece",
+        "version": "1.0.0",
         "parent_id": "pieceContainer_1_12",
         "image": "images/piece.png",
         "model": "models/piece.pbj"
