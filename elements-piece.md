@@ -13,7 +13,7 @@ TODO
         "canBeAttachedTo": [{
             "containerId": "pieceContainer_1_11",  //containerId_positionIndex
             "byPlayers": [0]                       //playerIndices who may move this piece
-        ]
+        }, ...]
     }
 
 ## Events
