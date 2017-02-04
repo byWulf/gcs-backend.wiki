@@ -20,5 +20,4 @@ _none_
 ## Can be attached to
 * [centerContainer](elements-centerContainer)  
 * [playerContainer](elements-playerContainer)  
-* [splittedRowContainer](elements-splittedRowContainer)  
-* [splittedColumnContainer](elements-splittedColumnContainer)  
+* [splittedContainer](elements-splittedContainer)  
