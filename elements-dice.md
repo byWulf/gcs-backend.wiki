@@ -37,16 +37,19 @@ The following forms are currently implemented:
             "image/diceSide5.png", 
             "image/diceSide6.png"
         ],
-        "sideUp": 3
+        "sideUp": 3,
+        "canBeRolledBy": [0] //playerIndices, who can currently rollt his dice
     }
 
 ## Events
 * [default events](events-elements-default)
 
 ## Methods
-_none_
+* dice.roll (fromSide, toSide, duration)
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)  
 * [centerContainer](elements-centerContainer)  
 * [playerContainer](elements-playerContainer)  
+* [splittedRowContainer](elements-splittedRowContainer)  
+* [splittedColumnContainer](elements-splittedColumnContainer)  
