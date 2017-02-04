@@ -52,5 +52,4 @@ The following forms are currently implemented:
 * [packageContainer](elements-packageContainer)  
 * [centerContainer](elements-centerContainer)  
 * [playerContainer](elements-playerContainer)  
-* [splittedRowContainer](elements-splittedRowContainer)  
-* [splittedColumnContainer](elements-splittedColumnContainer)  
+* [splittedContainer](elements-splittedContainer)  
