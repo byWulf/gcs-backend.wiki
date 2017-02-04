@@ -4,16 +4,15 @@ A piece container handles the possible positions of the pieces and defines, who 
 
 ## Definition
     {
-        "id": "pieceContainer_1",
+        "id": "pieceContainer_1",             //Use any id for identification
+        "type": "pieceContainer",
+        "version": "1.0.0",
         "parent_id": "board_0",
         "positions": [{
             "x": 5,
-            "y": 10,
-            "allowedPieces": [{
-                "id": "peg_1", 
-                "players": [0]
-            }, ...]
-        }, ...]
+            "y": 10
+        }, ...],
+        "stackStyle": "random" //"random", "stacked"
     }
 
 ## Events
