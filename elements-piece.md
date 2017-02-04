@@ -20,7 +20,7 @@ TODO
 * [default events](events-elements-default)
 
 ## Methods
-* piece.dropped (toContainerId)
+* piece.drop (toContainerId)
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)  
