@@ -1,4 +1,4 @@
-# Elements: object
+# Elements: button
 ## Description
 Use this for many game interactions (f.e. "I'm done with my turn").
 
