@@ -4,7 +4,9 @@ TODO
 
 ## Definition
     {
-        "id": "object_1",
+        "id": "card_1",               //Use any id for identification
+        "type": "card",
+        "version": "1.0.0",
         "parent_id": "cardFan_0",
         "order": 5, //cards in the container will be ordered by this value (highest is the topmost / rightmost card)
         "frontImage": "images/foobar.png", 
@@ -18,7 +20,7 @@ TODO
 * [default events](events-elements-default)
 
 ## Methods
-_none_
+* card.clicked
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)
