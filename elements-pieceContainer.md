@@ -27,5 +27,4 @@ _none_
 * [card](elements-card)  
 * [centerContainer](elements-centerContainer)  
 * [playerContainer](elements-playerContainer)  
-* [splittedRowContainer](elements-splittedRowContainer)  
-* [splittedColumnContainer](elements-splittedColumnContainer)  
+* [splittedContainer](elements-splittedContainer)  
