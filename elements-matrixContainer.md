@@ -13,6 +13,7 @@ There are different types:
 ## Definition
     {
         "id": "matrixContainer_1",
+        "type": "matrixContainer_v1",
         "parent_id": "roundTableContainer_1_playerContainer_0",
         "tileSize": 5,
         "tileForm": "square" //square, hexagonal, triangular
