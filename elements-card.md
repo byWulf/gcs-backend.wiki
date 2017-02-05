@@ -16,7 +16,7 @@ TODO
         "clickableFor": [0]           //players who may do a click action
         "canBeAttachedTo": [{
             "containerId": "cardList_1",
-            "order": 5,
+            "index": 5,
             "byPlayers": [0]
         }, ...]
     }
