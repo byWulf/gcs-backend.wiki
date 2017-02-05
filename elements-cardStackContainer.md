@@ -13,8 +13,7 @@ Cards will be displayed shattered (f.e. discard stack).
 ## Definition
     {
         "id": "cardStackContainer_1",             //Use any id for identification
-        "type": "cardStackContainer",
-        "version": "1.0.0",
+        "type": "cardStackContainer_v1",
         "parent_id": "centerContainer",
         "type": "ordered",
         "side": "back"                            //"back", "front"
