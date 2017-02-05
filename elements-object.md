@@ -5,8 +5,7 @@ If you want to display some kind of non-interactive object, you can use this ele
 ## Definition
     {
         "id": "object_1",             //Use any id for identification
-        "type": "object",
-        "version": "1.0.0",
+        "type": "object_v1",
         "parent_id": "board_0",
         "image": "images/foobar.png", //for 2d-frontends
         "model": "models/foobar.obj", //for 3d-frontends
