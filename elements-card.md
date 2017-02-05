@@ -12,7 +12,13 @@ TODO
         "backImage": "images/card.png", 
         "side": "front",              //"front", "back"
         "rotation": 0,                //for turning the card on the side, use f.e. 90
-        "frontVisibleFor": [0,1,3]    //player indizes, who may knwo the front side 
+        "frontVisibleFor": [0,1,3],   //player indizes, who may knwo the front side 
+        "clickableFor": [0]           //players who may do a click action
+        "droppable": [{
+            "containerId": "cardList_1",
+            "order": 5,
+            "byPlayers": [0]
+        }, ...]
     }
 
 ## Events
@@ -20,6 +26,7 @@ TODO
 
 ## Methods
 * card.clicked
+* card.dropped (containerId, order)
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)
