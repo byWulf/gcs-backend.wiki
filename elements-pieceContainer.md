@@ -5,8 +5,7 @@ A piece container handles the possible positions of the pieces and defines, who 
 ## Definition
     {
         "id": "pieceContainer_1",             //Use any id for identification
-        "type": "pieceContainer",
-        "version": "1.0.0",
+        "type": "pieceContainer_v1",
         "parent_id": "board_0",
         "positions": [{
             "x": 5,
