@@ -5,8 +5,7 @@ TODO
 ## Definition
     {
         "id": "piece_1",                           //Use any id for identification
-        "type": "piece",
-        "version": "1.0.0",
+        "type": "piece_v1",
         "parent_id": "pieceContainer_1_12",        //containerId_positionIndex
         "image": "images/piece.png",
         "model": "models/piece.pbj",
