@@ -1,4 +1,6 @@
 # Elements
+The element types are versionized, so when new features are needed in an element, the version number must be incremented and all frontends and gamebases must implement the new specification. For this reason, the version shouldn't change too often, so please save feature requests and implement them all at once.
+
 ## Base
 [centerContainer](elements-centerContainer)  
 [playerContainer](elements-playerContainer)  
