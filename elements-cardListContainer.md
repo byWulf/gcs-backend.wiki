@@ -5,8 +5,7 @@ A flat list of cards lying on the table. If `"side": "front"`, the players will 
 ## Definition
     {
         "id": "cardListContainer_1",             //Use any id for identification
-        "type": "cardListContainer",
-        "version": "1.0.0",
+        "type": "cardListContainer_v1",
         "parent_id": "centerContainer",
         "side": "front"                          //"back", "front"
     }
