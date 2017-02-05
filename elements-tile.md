@@ -13,6 +13,7 @@ TODO
         "frontVisibleFor": [0,1,3],   //player indizes, who may knwo the front side (otherwise
                                       //won't be transfered to the frontend)
         "rotation": 90,
+        "clickableFor": [0]           //players who may do a click action
         "canBeAttachedTo": [{
             "containerId": "matrixContainer_1", 
             "x": -1,
@@ -26,6 +27,7 @@ TODO
 * [default events](events-elements-default)
 
 ## Methods
+* tile.click
 * tile.drop (containerId, x, y, rotation)
 
 ## Can be attached to
