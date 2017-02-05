@@ -5,8 +5,7 @@ TODO
 ## Definition
     {
         "id": "tile_1",               //Use any id for identification
-        "type": "tile",
-        "version": "1.0.0",
+        "type": "tile_v1",
         "parent_id": "matrixContainer_0_-2_3", //matrixContainerId_x_y
         "frontImage": "images/foobar.png", 
         "backImage": "images/card.png", 
