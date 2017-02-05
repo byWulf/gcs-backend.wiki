@@ -20,6 +20,7 @@ TODO
 * [default events](events-elements-default)
 
 ## Methods
+* piece.click
 * piece.drop (containerId, index)
 
 ## Can be attached to
