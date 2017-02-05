@@ -1,13 +1,14 @@
 # Elements: cardListContainer
 ## Description
-A flat list of cards lying on the table. If `"side": "front"`, the players will see the front sides of the cards. If `"side": "back"`, the front sides will not be transfered to the clients.
+A flat list of cards lying on the table.
 
 ## Definition
     {
         "id": "cardListContainer_1",             //Use any id for identification
         "type": "cardListContainer_v1",
         "parent_id": "centerContainer",
-        "side": "front"                          //"back", "front"
+        "cardsPerRow": 2,                        //0 for all cards in one row
+        "maxRows": 3                             //min. 1
     }
 
 ## Events
