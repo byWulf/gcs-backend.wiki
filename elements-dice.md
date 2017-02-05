@@ -25,8 +25,7 @@ The following forms are currently implemented:
 ## Definition
     {
         "id": "dice_1",             //Use any id for identification
-        "type": "dice",
-        "version": "1.0.0",
+        "type": "dice_v1",
         "parent_id": "centerContainer",
         "form": "cube",
         "sides": [                    //optional, use it for using own display values instead of the default ones
