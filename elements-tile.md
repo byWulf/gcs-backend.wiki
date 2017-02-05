@@ -14,7 +14,9 @@ TODO
                                       //won't be transfered to the frontend)
         "rotation": 90,
         "canBeAttachedTo": [{
-            "containerId": "matrixContainer_1_-2_4",  //matrixContainerId_x_y
+            "containerId": "matrixContainer_1", 
+            "x": -1,
+            "y": 5,
             "rotations": [0, 90, 270],                //only in these rotations it may be dropped
             "byPlayers": [0]                          //playerIndices who may move this piece
         }, ...]
