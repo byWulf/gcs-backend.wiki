@@ -16,7 +16,7 @@ TODO
         "clickableFor": [0]           //players who may do a click action
         "canBeAttachedTo": [{
             "containerId": "cardList_1",
-            "index": 5,
+            "order": 5,
             "byPlayers": [0]
         }, ...]
     }
@@ -25,8 +25,8 @@ TODO
 * [default events](events-elements-default)
 
 ## Methods
-* card.clicked
-* card.dropped (containerId, order)
+* card.click
+* card.drop(containerId, order)
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)
