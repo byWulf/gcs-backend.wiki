@@ -5,8 +5,7 @@ This symbolizes a game board with a background image.
 ## Definition
     {
         "id": "board_1",             //Use any id for identification
-        "type": "board",
-        "version": "1.0.0",
+        "type": "board_v1",
         "parent_id": "centerContainer",
         "image": "images/board.png"
     }
