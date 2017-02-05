@@ -10,7 +10,8 @@ TODO
         "image": "images/piece.png",
         "model": "models/piece.pbj",
         "canBeAttachedTo": [{
-            "containerId": "pieceContainer_1_11",  //containerId_positionIndex
+            "containerId": "pieceContainer_1",
+            "fieldIndex": 5,                       //Index of the field in the pieceContainer
             "byPlayers": [0]                       //playerIndices who may move this piece
         }, ...]
     }
