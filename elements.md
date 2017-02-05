@@ -1,8 +1,10 @@
 # Elements
-## Containers
+## Base
 [centerContainer](elements-centerContainer)  
 [playerContainer](elements-playerContainer)  
 [packageContainer](elements-packageContainer)  
+
+## Containers
 [splittedContainer](elements-splittedContainer)  
 [matrixContainer](elements-matrixContainer)  
 [pieceContainer](elements-pieceContainer)  
