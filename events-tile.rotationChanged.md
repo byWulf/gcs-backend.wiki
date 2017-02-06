@@ -4,5 +4,5 @@
         "action": "elementEvent",
         "event": "tile.rotationChanged",
         "elementId": "foobar",
-        "newRotation": 90
+        "rotation": 90
     }
