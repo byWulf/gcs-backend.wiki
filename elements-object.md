@@ -16,7 +16,8 @@ If you want to display some kind of non-interactive object, you can use this ele
     }
 
 ## Events
-* [default events](events-elements-default)
+* [element.added](events-element.added)  
+* [element.removed](events-element.removed)  
 
 ## Methods
 _none_
