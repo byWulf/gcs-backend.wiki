@@ -2,7 +2,7 @@
 ## Description
 TODO
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "card_1",               //Use any id for identification
         "type": "card_v1",
