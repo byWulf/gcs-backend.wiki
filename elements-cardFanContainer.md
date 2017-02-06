@@ -15,6 +15,7 @@ There may only be one cardFanContainer for each player.
 ## Events
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
+* [element.moved](events-element.moved)  
 
 ## Methods
 _none_
