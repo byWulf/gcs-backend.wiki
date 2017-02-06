@@ -31,8 +31,8 @@ TODO
 * [card.permissionsChanged](events-card.permissionsChanged)  
 
 ## Methods
-* card.click
-* card.drop(containerId, order)
+* [card.click](methods-card.click)
+* [card.drop](methods-card.drop)
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)
