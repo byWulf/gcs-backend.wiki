@@ -41,7 +41,8 @@ The following forms are currently implemented:
     }
 
 ## Events
-* [default events](events-elements-default)
+* [element.added](events-element.added)  
+* [element.removed](events-element.removed)  
 * dice.rolled (fromSide, toSide, duration)
 
 ## Methods
