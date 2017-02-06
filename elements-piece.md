@@ -24,8 +24,8 @@ TODO
 * [piece.permissionsChanged](events-piece.permissionsChanged)  
 
 ## Methods
-* piece.click
-* piece.drop (containerId, index)
+* [piece.click](methods-piece.click)
+* [piece.drop](methods-piece.drop) (containerId, index)
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)  
