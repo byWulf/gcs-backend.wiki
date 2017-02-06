@@ -16,6 +16,7 @@ Later you can use containerId_rowIndex_columnIndex (f.e. `"splittedContainer_1_0
 ## Events
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
+* [element.moved](events-element.moved)  
 
 ## Methods
 _none_
