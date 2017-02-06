@@ -19,6 +19,7 @@ If you want to display some kind of non-interactive object, you can use this ele
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [element.moved](events-element.moved)  
+* [object.positionChanged](events-object.positionChanged)
 
 ## Methods
 _none_
