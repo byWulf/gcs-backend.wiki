@@ -1,6 +1,6 @@
 # Elements: pieceContainer
 ## Description
-A piece container handles the possible positions of the pieces and defines, who they can be grouped/stacked.
+A piece container handles the possible positions of the pieces.
 
 ## Definition
     {
@@ -10,8 +10,7 @@ A piece container handles the possible positions of the pieces and defines, who 
         "positions": [{
             "x": 5,
             "y": 10
-        }, ...],
-        "stackStyle": "random" //"random", "stacked"
+        }, ...]
     }
 
 ## Events
