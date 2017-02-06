@@ -4,5 +4,5 @@
         "action": "elementEvent",
         "event": "card.orderChanged",
         "elementId": "foobar",
-        "newOrder": 5
+        "order": 5
     }
