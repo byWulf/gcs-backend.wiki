@@ -15,7 +15,8 @@ A piece container handles the possible positions of the pieces and defines, who 
     }
 
 ## Events
-* [default events](elements-default-events)
+* [element.added](events-element.added)  
+* [element.removed](events-element.removed)  
 
 ## Methods
 _none_
