@@ -25,6 +25,10 @@ TODO
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [element.moved](events-element.moved)  
+* [card.sideChanged](events-card.sideChanged)  
+* [card.rotationChanged](events-card.rotationChanged)  
+* [card.orderChanged](events-card.orderChanged)  
+* [card.permissionsChanged](events-card.permissionsChanged)  
 
 ## Methods
 * card.click
