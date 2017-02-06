@@ -2,7 +2,7 @@
 ## Description
 A flat list of cards lying on the table.
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "cardListContainer_1",             //Use any id for identification
         "type": "cardListContainer_v1",
