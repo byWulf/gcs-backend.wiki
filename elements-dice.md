@@ -44,7 +44,7 @@ The following forms are currently implemented:
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [element.moved](events-element.moved)  
-* dice.rolled (fromSide, toSide, duration)
+* [dice.rolled](events-dice.rolled)  
 
 ## Methods
 * dice.roll
