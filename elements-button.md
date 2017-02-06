@@ -20,7 +20,7 @@ Use this for many game interactions (f.e. "I'm done with my turn").
 * [button.permissionsChanged](events-button.permissionsChanged)  
 
 ## Methods
-* button.clicked
+* [button.click](methods-button.click)
 
 ## Can be attached to
 * [centerContainer](elements-centerContainer)  
