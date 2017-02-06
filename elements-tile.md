@@ -2,7 +2,7 @@
 ## Description
 TODO
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "tile_1",               //Use any id for identification
         "type": "tile_v1",
