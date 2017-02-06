@@ -27,6 +27,9 @@ TODO
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [element.moved](events-element.moved)  
+* [tile.sideChanged](events-tile.sideChanged)  
+* [tile.rotationChanged](events-tile.rotationChanged)  
+* [tile.permissionsChanged](events-tile.permissionsChanged)  
 
 ## Methods
 * tile.click
