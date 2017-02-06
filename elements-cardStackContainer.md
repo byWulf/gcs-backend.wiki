@@ -10,7 +10,7 @@ Cards will be displayed with little position differences.
 ### random
 Cards will be displayed shattered (f.e. discard stack). 
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "cardStackContainer_1",             //Use any id for identification
         "type": "cardStackContainer_v1",
