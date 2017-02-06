@@ -10,7 +10,7 @@ There are different types:
 ### Triangular
 ![matrixContainer_triangular.png](https://github.com/byWulf/gcs-backend/blob/master/wiki/elements/matrixContainer_triangular.png)
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "matrixContainer_1",
         "type": "matrixContainer_v1",
