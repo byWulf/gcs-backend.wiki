@@ -23,9 +23,6 @@ There are different types:
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [element.moved](events-element.moved)  
-* matrixContainer.scrollTo
-  * x
-  * y
 
 ## Methods
 _none_
