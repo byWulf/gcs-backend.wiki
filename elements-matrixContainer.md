@@ -20,7 +20,8 @@ There are different types:
     }
 
 ## Events
-* [default events](events-elements-default)  
+* [element.added](events-element.added)  
+* [element.removed](events-element.removed)  
 * matrixContainer.scrollTo
   * x
   * y
