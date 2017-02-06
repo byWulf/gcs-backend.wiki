@@ -4,5 +4,5 @@
         "action": "elementEvent",
         "event": "tile.sideChanged",
         "elementId": "foobar",
-        "newSide": "back"            //"front", "back"
+        "side": "back"            //"front", "back"
     }
