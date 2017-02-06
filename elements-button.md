@@ -2,7 +2,7 @@
 ## Description
 Use this for many game interactions (f.e. "I'm done with my turn").
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "button_1",             //Use any id for identification
         "type": "button_v1",
