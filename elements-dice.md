@@ -45,6 +45,7 @@ The following forms are currently implemented:
 * [element.removed](events-element.removed)  
 * [element.moved](events-element.moved)  
 * [dice.rolled](events-dice.rolled)  
+* [dice.permissionsChanged](events-dice.permissionsChanged)
 
 ## Methods
 * dice.roll
