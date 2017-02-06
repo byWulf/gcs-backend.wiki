@@ -1,3 +1,7 @@
 # element.removed
-Data:
-* the data of the element which is removed
+## Definition
+    {
+        "action": "elementEvent",
+        "event": "element.removed",
+        "id": "foobarContainer_1"
+    }
