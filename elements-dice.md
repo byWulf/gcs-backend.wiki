@@ -48,7 +48,7 @@ The following forms are currently implemented:
 * [dice.permissionsChanged](events-dice.permissionsChanged)
 
 ## Methods
-* dice.roll
+* [dice.roll](methods-dice.roll)
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)  
