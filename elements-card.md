@@ -22,7 +22,8 @@ TODO
     }
 
 ## Events
-* [default events](events-elements-default)
+* [element.added](events-element.added)  
+* [element.removed](events-element.removed)  
 
 ## Methods
 * card.click
