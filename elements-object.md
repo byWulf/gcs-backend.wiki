@@ -18,6 +18,7 @@ If you want to display some kind of non-interactive object, you can use this ele
 ## Events
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
+* [element.moved](events-element.moved)  
 
 ## Methods
 _none_
