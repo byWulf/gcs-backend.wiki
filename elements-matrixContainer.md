@@ -22,6 +22,7 @@ There are different types:
 ## Events
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
+* [element.moved](events-element.moved)  
 * matrixContainer.scrollTo
   * x
   * y
