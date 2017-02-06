@@ -25,7 +25,7 @@ TODO
 
 ## Methods
 * [piece.click](methods-piece.click)
-* [piece.drop](methods-piece.drop) (containerId, index)
+* [piece.drop](methods-piece.drop)
 
 ## Can be attached to
 * [packageContainer](elements-packageContainer)  
