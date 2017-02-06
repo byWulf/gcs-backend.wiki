@@ -4,5 +4,5 @@
         "action": "elementEvent",
         "event": "card.rotationChanged",
         "elementId": "foobar",
-        "newRotation": 90
+        "rotation": 90
     }
