@@ -22,7 +22,7 @@ The following forms are currently implemented:
 ### icosahedron
 20 sides
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "dice_1",             //Use any id for identification
         "type": "dice_v1",
