@@ -21,6 +21,7 @@ Cards will be displayed shattered (f.e. discard stack).
 ## Events
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
+* [element.moved](events-element.moved)  
 
 ## Methods
 _none_
