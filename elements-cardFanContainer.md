@@ -13,7 +13,8 @@ There may only be one cardFanContainer for each player.
     }
 
 ## Events
-* [default events](events-elements-default)
+* [element.added](events-element.added)  
+* [element.removed](events-element.removed)  
 
 ## Methods
 _none_
