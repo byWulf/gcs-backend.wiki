@@ -1,5 +1,5 @@
 # Events
-These events get send from the game to the backend.
+These events have to be sent from the game base to the backend.
 
 ## General
 * [element.added](events-element.added)  
