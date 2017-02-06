@@ -21,8 +21,7 @@ TODO
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [element.moved](events-element.moved)  
-* [piece.clicked](events-piece.clicked)  
-* [piece.dropped](events-piece.dropped)  
+* [piece.permissionsChanged](events-piece.permissionsChanged)  
 
 ## Methods
 * piece.click
