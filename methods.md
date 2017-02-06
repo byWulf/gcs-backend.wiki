@@ -1,6 +1,5 @@
 # Methods
-These methods get sent from the backend to the game.
-
+These methods are sent from the backend to the game.
 
 ## Button
 * [button.click](methods-button.click)
