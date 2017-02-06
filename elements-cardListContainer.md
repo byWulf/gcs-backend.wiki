@@ -14,6 +14,7 @@ A flat list of cards lying on the table.
 ## Events
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
+* [element.moved](events-element.moved)  
 
 ## Methods
 _none_
