@@ -19,7 +19,8 @@ Cards will be displayed shattered (f.e. discard stack).
     }
 
 ## Events
-* [default events](events-elements-default)
+* [element.added](events-element.added)  
+* [element.removed](events-element.removed)  
 
 ## Methods
 _none_
