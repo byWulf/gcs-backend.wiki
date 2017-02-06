@@ -4,7 +4,7 @@ You can split a container into several distinct containers with this element.
 
 Later you can use containerId_rowIndex_columnIndex (f.e. `"splittedContainer_1_0_1"`) as containerId to attach elements to this new container part.
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "splittedContainer_1",             //Use any id for identification
         "type": "splittedContainer_v1",
