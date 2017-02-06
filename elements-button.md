@@ -11,7 +11,7 @@ Use this for many game interactions (f.e. "I'm done with my turn").
         "x": 0.5,                     //0 = container center, -1 = left container border, 1 = right container border
         "y": 0.5,                     //0 = container center, -1 = top container border, 1 = bottom container border
         "label": "Some action",
-        "clickableBy": [0]
+        "clickableFor": [0]
     }
 
 ## Events
