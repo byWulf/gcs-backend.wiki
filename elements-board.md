@@ -2,7 +2,7 @@
 ## Description
 This symbolizes a game board with a background image.
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "board_1",             //Use any id for identification
         "type": "board_v1",
