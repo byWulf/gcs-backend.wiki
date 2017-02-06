@@ -4,7 +4,7 @@ Cards will be displayed vertically in a fan, like a player is holding them in hi
 
 There may only be one cardFanContainer for each player.
 
-## Definition
+## Definition for backend and frontend
     {
         "id": "cardFanContainer_1",             //Use any id for identification
         "type": "cardFanContainer_v1",
