@@ -16,6 +16,7 @@ Use this for many game interactions (f.e. "I'm done with my turn").
 ## Events
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
+* [element.moved](events-element.moved)  
 
 ## Methods
 * button.clicked
