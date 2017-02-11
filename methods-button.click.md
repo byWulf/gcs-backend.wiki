@@ -1,8 +1,8 @@
 # Methods: button.click
 ## Description
 If a button is clicked, the system first checks, if the butto is  
-1. visible to the player  
-2. clickable by the player  
+* visible to the player  
+* clickable by the player  
 If these conditions match, the method call is forwarded to the game.
 
 ## Definition
