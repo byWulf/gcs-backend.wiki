@@ -2,7 +2,7 @@
 ## Description
 If a button is clicked, the system first checks, if the butto is  
 1. visible to the player  
-1. clickable by the player  
+2. clickable by the player  
 If these conditions match, the method call is forwarded to the game.
 
 ## Definition
