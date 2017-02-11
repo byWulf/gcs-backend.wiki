@@ -4,5 +4,6 @@
         "action": "elementEvent",
         "event": "button.permissionsChanged",
         "elementId": "foobar",
-        "clickableFor": [0]
+        "clickableFor": [0],
+        "visibleFor": [0]
     }
