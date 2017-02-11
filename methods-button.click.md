@@ -10,5 +10,6 @@ If these conditions match, the method call is forwarded to the game.
     {
         "action": "elementMethod",
         "player": 4,                  //playerIndex, who did this action
-        "method": "button.click"
+        "method": "button.click",
+        "elementId": "button_1"
     }
