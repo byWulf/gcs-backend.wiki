@@ -1,4 +1,6 @@
 # Methods: card.drop
+## Description
+Only if the card is configured to be dropped to the given container to the given order by the player, the method call is forwarded to the game.
 ## Definition
     {
         "action": "elementMethod",
