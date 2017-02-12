@@ -3,10 +3,10 @@
     {
         "action": "event",
         "event": "element.added",
-        "type": "tile_v1",
+        "id": "foobar",         //Used to identify the element in later events and method calls
+        "type": "tile_v1",      //As stated on the element page
+        "parent_id": "centerContainer",
         "element": {
-            "id": "foobar",
-            "container": "packageContainer",
             ... (see element definition)
         }
     }
