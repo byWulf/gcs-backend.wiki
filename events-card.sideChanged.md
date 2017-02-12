@@ -3,7 +3,7 @@
     {
         "action": "event",
         "event": "card.sideChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "side": "back",            //"front", "back"
         "duration": 50
     }
