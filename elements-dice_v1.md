@@ -24,8 +24,6 @@ The following forms are currently implemented:
 
 ## Definition for backend
     {
-        "id": "dice_1",             //Use any id for identification
-        "parent_id": "centerContainer",
         "form": "cube",
         "sides": [                    //optional, use it for using own display values instead of the default ones
             "image/diceSide1.png", 
