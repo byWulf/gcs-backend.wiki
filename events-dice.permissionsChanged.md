@@ -3,7 +3,7 @@
     {
         "action": "event",
         "event": "dice.permissionsChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "canBeRolledBy": [0]
     }
 
@@ -11,6 +11,6 @@
     {
         "action": "event",
         "event": "dice.permissionsChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "canBeRolled": true
     }
