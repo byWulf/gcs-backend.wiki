@@ -4,8 +4,6 @@ A piece container handles the possible positions of the pieces.
 
 ## Definition for backend and frontend
     {
-        "id": "pieceContainer_1",             //Use any id for identification
-        "parent_id": "board_0",
         "positions": [{
             "x": 5,
             "y": 10
