@@ -22,6 +22,7 @@ Cards will be displayed shattered (f.e. discard stack).
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [element.moved](events-element.moved)  
+* [cardStackContainer.shuffled](events-cardStackContainer.shuffled)
 
 ## Methods
 _none_
