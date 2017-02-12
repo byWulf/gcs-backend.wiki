@@ -1,7 +1,7 @@
 # element.removed
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "element.removed",
         "id": "foobarContainer_1"
     }
