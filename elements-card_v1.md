@@ -20,9 +20,6 @@ TODO
 
 ## Definition for frontend
     {
-        "id": "card_1",               //Use any id for identification
-        "type": "card_v1",
-        "parent_id": "cardFan_0",
         "order": 5, 
         "frontImage": "images/foobar.png", //will be null if the player is not allowed to see the front
         "backImage": "images/card.png", 
