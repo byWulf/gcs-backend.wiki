@@ -1,11 +1,10 @@
-# Elements: card
+# Elements: card_v1
 ## Description
 TODO
 
 ## Definition for backend
     {
         "id": "card_1",               //Use any id for identification
-        "type": "card_v1",
         "parent_id": "cardFan_0",
         "order": 5, //cards in the container will be ordered by this value (highest is the topmost / rightmost card)
         "frontImage": "images/foobar.png", 
