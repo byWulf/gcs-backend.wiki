@@ -1,7 +1,7 @@
 # element.moved
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "element.moved",
         "elementId": "foobar",
         "toContainerId": "playerContainer_1",
