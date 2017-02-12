@@ -1,7 +1,7 @@
 # dice.rolled
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "dice.rolled",
         "elementId": "foobar",
         "sideUp": 5,
