@@ -4,8 +4,6 @@ TODO
 
 ## Definition for backend
     {
-        "id": "piece_1",                           //Use any id for identification
-        "parent_id": "pieceContainer_1_12",        //containerId_positionIndex
         "image": "images/piece.png",
         "model": "models/piece.pbj",
         "clickableFor": [0]                        //players who may do a click action
