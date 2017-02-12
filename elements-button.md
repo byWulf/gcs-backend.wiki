@@ -2,7 +2,7 @@
 ## Description
 Use this for many game interactions (f.e. "I'm done with my turn").
 
-## Definition for backend and frontend
+## Definition for backend
     {
         "id": "button_1",             //Use any id for identification
         "type": "button_v1",
@@ -15,12 +15,25 @@ Use this for many game interactions (f.e. "I'm done with my turn").
         "visibleFor": [0]
     }
 
-## Events
+## Definition for frontend
+    {
+        "id": "button_1",             //Use any id for identification
+        "type": "button_v1",
+        "parent_id": "playerContainer_0",
+        "size": 1.5,                  //factor of the original size
+        "x": 0.5,                     //0 = container center, -1 = left container border, 1 = right container border
+        "y": 0.5,                     //0 = container center, -1 = top container border, 1 = bottom container border
+        "label": "Some action",
+        "clickable": true
+    }
+
+
+## Events from game to backend
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [button.permissionsChanged](events-button.permissionsChanged)  
 
-## Methods
+## Methods from backend to game
 * [button.click](methods-button.click)
 
 ## Can be attached to
