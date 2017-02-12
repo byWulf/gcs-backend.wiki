@@ -1,11 +1,10 @@
-# Elements: pieceContainer
+# Elements: pieceContainer_v1
 ## Description
 A piece container handles the possible positions of the pieces.
 
 ## Definition for backend and frontend
     {
         "id": "pieceContainer_1",             //Use any id for identification
-        "type": "pieceContainer_v1",
         "parent_id": "board_0",
         "positions": [{
             "x": 5,
