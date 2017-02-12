@@ -4,8 +4,6 @@ This symbolizes a game board with a background image.
 
 ## Definition for backend and frontend
     {
-        "id": "board_1",             //Use any id for identification
-        "parent_id": "centerContainer",
         "image": "images/board.png"
     }
 
