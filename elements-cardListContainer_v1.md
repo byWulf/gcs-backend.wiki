@@ -4,8 +4,6 @@ A flat list of cards lying on the table.
 
 ## Definition for backend and frontend
     {
-        "id": "cardListContainer_1",             //Use any id for identification
-        "parent_id": "centerContainer",
         "cardsPerRow": 2,                        //0 for all cards in one row
         "maxRows": 3                             //min. 1
     }
