@@ -1,7 +1,7 @@
 # piece.permissionsChanged
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "piece.permissionsChanged",
         "elementId": "foobar",
         "clickableFor": [0]                        //players who may do a click action
