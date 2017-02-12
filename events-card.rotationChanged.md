@@ -3,7 +3,7 @@
     {
         "action": "event",
         "event": "card.rotationChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "rotation": 90,
         "duration": 50
     }
