@@ -1,7 +1,7 @@
 # card.orderChanged
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "card.orderChanged",
         "elementId": "foobar",
         "order": 5
