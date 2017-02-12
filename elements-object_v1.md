@@ -1,11 +1,10 @@
-# Elements: object
+# Elements: object_v1
 ## Description
 If you want to display some kind of non-interactive object, you can use this element. It just displays an image (or model in 3d-frontends).
 
 ## Definition for backend and frontend
     {
         "id": "object_1",             //Use any id for identification
-        "type": "object_v1",
         "parent_id": "board_0",
         "image": "images/foobar.png", //for 2d-frontends
         "model": "models/foobar.obj", //for 3d-frontends
