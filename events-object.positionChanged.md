@@ -1,7 +1,7 @@
 # object.positionChanged
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "object.positionChanged",
         "elementId": "foobar",
         "newRotation": 90,
