@@ -2,7 +2,7 @@
 ## Description
 TODO
 
-## Definition for backend and frontend
+## Definition for backend
     {
         "id": "tile_1",               //Use any id for identification
         "type": "tile_v1",
@@ -20,6 +20,24 @@ TODO
             "y": 5,
             "rotations": [0, 90, 270],                //only in these rotations it may be dropped
             "byPlayers": [0]                          //playerIndices who may move this piece
+        }, ...]
+    }
+
+## Definition for frontend
+    {
+        "id": "tile_1",               //Use any id for identification
+        "type": "tile_v1",
+        "parent_id": "matrixContainer_0_-2_3", //matrixContainerId_x_y
+        "frontImage": "images/foobar.png", //will be null if the player is not allowed to see it
+        "backImage": "images/card.png", 
+        "side": "front",              //front, back
+        "rotation": 90,
+        "clickable": true,          
+        "canBeAttachedTo": [{
+            "containerId": "matrixContainer_1", 
+            "x": -1,
+            "y": 5,
+            "rotations": [0, 90, 270]                //only in these rotations it may be dropped
         }, ...]
     }
 
