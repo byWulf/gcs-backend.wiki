@@ -1,7 +1,7 @@
 # tile.permissionsChanged
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "tile.permissionsChanged",
         "elementId": "foobar",
         "frontVisibleFor": [0,1,3],   //player indizes, who may knwo the front side (otherwise
