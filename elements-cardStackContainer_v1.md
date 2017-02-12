@@ -1,4 +1,4 @@
-# Elements: cardStackContainer
+# Elements: cardStackContainer_v1
 ## Description
 A stack of cards in different appearances.
 ### ordered
@@ -13,7 +13,6 @@ Cards will be displayed shattered (f.e. discard stack).
 ## Definition for backend and frontend
     {
         "id": "cardStackContainer_1",             //Use any id for identification
-        "type": "cardStackContainer_v1",
         "parent_id": "centerContainer",
         "type": "ordered"
     }
