@@ -22,9 +22,6 @@ TODO
 
 ## Definition for frontend
     {
-        "id": "tile_1",               //Use any id for identification
-        "type": "tile_v1",
-        "parent_id": "matrixContainer_0_-2_3", //matrixContainerId_x_y
         "frontImage": "images/foobar.png", //will be null if the player is not allowed to see it
         "backImage": "images/card.png", 
         "side": "front",              //front, back
