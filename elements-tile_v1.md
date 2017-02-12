@@ -1,11 +1,10 @@
-# Elements: tile
+# Elements: tile_v1
 ## Description
 TODO
 
 ## Definition for backend
     {
         "id": "tile_1",               //Use any id for identification
-        "type": "tile_v1",
         "parent_id": "matrixContainer_0_-2_3", //matrixContainerId_x_y
         "frontImage": "images/foobar.png", 
         "backImage": "images/card.png", 
