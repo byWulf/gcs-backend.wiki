@@ -1,7 +1,7 @@
 # tile.rotationChanged
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "tile.rotationChanged",
         "elementId": "foobar",
         "rotation": 90
