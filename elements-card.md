@@ -2,7 +2,7 @@
 ## Description
 TODO
 
-## Definition for backend and frontend
+## Definition for backend
     {
         "id": "card_1",               //Use any id for identification
         "type": "card_v1",
@@ -18,6 +18,23 @@ TODO
             "containerId": "cardList_1",
             "order": 5,
             "byPlayers": [0]
+        }, ...]
+    }
+
+## Definition for frontend
+    {
+        "id": "card_1",               //Use any id for identification
+        "type": "card_v1",
+        "parent_id": "cardFan_0",
+        "order": 5, 
+        "frontImage": "images/foobar.png", //will be null if the player is not allowed to see the front
+        "backImage": "images/card.png", 
+        "side": "front",              //"front", "back"
+        "rotation": 0,                //for turning the card on the side, use f.e. 90
+        "clickable": true,          
+        "canBeAttachedTo": [{
+            "containerId": "cardList_1",
+            "order": 5
         }, ...]
     }
 
