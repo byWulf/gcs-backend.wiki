@@ -5,6 +5,7 @@ These events have to be sent from the game base to the backend.
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [element.moved](events-element.moved)  
+* [information.error](events-information.error)
 
 ## Button
 * [button.permissionsChanged](events-button.permissionsChanged)
