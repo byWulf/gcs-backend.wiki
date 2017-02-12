@@ -28,12 +28,12 @@ Use this for many game interactions (f.e. "I'm done with my turn").
     }
 
 
-## Events from game to backend
+## Events
 * [element.added](events-element.added)  
 * [element.removed](events-element.removed)  
 * [button.permissionsChanged](events-button.permissionsChanged)  
 
-## Methods from backend to game
+## Methods
 * [button.click](methods-button.click)
 
 ## Can be attached to
