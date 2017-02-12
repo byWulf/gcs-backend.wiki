@@ -3,7 +3,7 @@
     {
         "action": "event",
         "event": "button.permissionsChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "clickableFor": [0],
         "visibleFor": [0]
     }
@@ -12,7 +12,7 @@
     {
         "action": "event",
         "event": "button.permissionsChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "clickable": true,
         "visible": true
     }
