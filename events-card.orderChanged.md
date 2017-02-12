@@ -3,7 +3,7 @@
     {
         "action": "event",
         "event": "card.orderChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "order": 5,
         "duration": 50
     }
