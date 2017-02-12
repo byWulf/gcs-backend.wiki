@@ -1,5 +1,5 @@
 # tile.permissionsChanged
-## Definition
+## Definition for backend
     {
         "action": "event",
         "event": "tile.permissionsChanged",
@@ -13,5 +13,20 @@
             "y": 5,
             "rotations": [0, 90, 270],                //only in these rotations it may be dropped
             "byPlayers": [0]                          //playerIndices who may move this piece
+        }, ...]
+    }
+
+## Definition for frontend
+    {
+        "action": "event",
+        "event": "tile.permissionsChanged",
+        "elementId": "foobar",
+        "frontImage": "images/foobar.png",
+        "clickable": true,          
+        "canBeAttachedTo": [{
+            "containerId": "matrixContainer_1", 
+            "x": -1,
+            "y": 5,
+            "rotations": [0, 90, 270]                //only in these rotations it may be dropped
         }, ...]
     }
