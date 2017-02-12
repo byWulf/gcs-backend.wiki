@@ -1,7 +1,7 @@
 # card.permissionsChanged
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "card.permissionsChanged",
         "elementId": "foobar",
         "frontVisibleFor": [0,1,3],   //player indizes, who may knwo the front side 
