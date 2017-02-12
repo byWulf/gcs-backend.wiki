@@ -1,4 +1,4 @@
-# Elements: matrixContainer
+# Elements: matrixContainer_v1
 ## Description
 In a matrix container, you can attach tile elements in a dynamic matrix. That container is scrollable and can be expanded limitless.
 
@@ -13,7 +13,6 @@ There are different types:
 ## Definition for backend and frontend
     {
         "id": "matrixContainer_1",
-        "type": "matrixContainer_v1",
         "parent_id": "roundTableContainer_1_playerContainer_0",
         "tileSize": 5,
         "tileForm": "square" //square, hexagonal, triangular
