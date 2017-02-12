@@ -1,5 +1,5 @@
 # information.error
-## Definition Backend
+## Definition for backend
     {
         "action": "event",
         "event": "information.error",
@@ -7,7 +7,7 @@
         "toPlayers": [0]
     }
 
-## Definition Frontend
+## Definition for frontend
 Only the specificied players will receive this event.
 
     {
