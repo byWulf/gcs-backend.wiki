@@ -12,7 +12,6 @@ There are different types:
 
 ## Definition for backend and frontend
     {
-        "tileSize": 5,
         "tileForm": "square" //square, hexagonal, triangular
     }
 
