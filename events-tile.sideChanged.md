@@ -1,7 +1,7 @@
 # tile.sideChanged
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "tile.sideChanged",
         "elementId": "foobar",
         "side": "back"            //"front", "back"
