@@ -1,7 +1,7 @@
 # card.rotationChanged
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "card.rotationChanged",
         "elementId": "foobar",
         "rotation": 90
