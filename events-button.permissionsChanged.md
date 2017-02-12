@@ -1,7 +1,7 @@
 # button.permissionsChanged
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "button.permissionsChanged",
         "elementId": "foobar",
         "clickableFor": [0],
