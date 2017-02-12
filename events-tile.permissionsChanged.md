@@ -3,7 +3,7 @@
     {
         "action": "event",
         "event": "tile.permissionsChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "frontVisibleFor": [0,1,3],   //player indizes, who may knwo the front side (otherwise
                                       //won't be transfered to the frontend)
         "clickableFor": [0],          //players who may do a click action
@@ -20,7 +20,7 @@
     {
         "action": "event",
         "event": "tile.permissionsChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "frontImage": "images/foobar.png",
         "clickable": true,          
         "canBeAttachedTo": [{
