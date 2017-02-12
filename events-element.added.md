@@ -1,7 +1,7 @@
 # element.added
 ## Definition
     {
-        "action": "elementEvent",
+        "action": "event",
         "event": "element.added",
         "element": {
             "id": "foobar",
