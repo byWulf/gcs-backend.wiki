@@ -12,8 +12,6 @@ Cards will be displayed shattered (f.e. discard stack).
 
 ## Definition for backend and frontend
     {
-        "id": "cardStackContainer_1",             //Use any id for identification
-        "parent_id": "centerContainer",
         "type": "ordered"
     }
 
