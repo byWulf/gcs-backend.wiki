@@ -4,8 +4,6 @@ TODO
 
 ## Definition for backend
     {
-        "id": "tile_1",               //Use any id for identification
-        "parent_id": "matrixContainer_0_-2_3", //matrixContainerId_x_y
         "frontImage": "images/foobar.png", 
         "backImage": "images/card.png", 
         "side": "front",              //front, back
