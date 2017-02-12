@@ -2,7 +2,7 @@
 ## Description
 TODO
 
-## Definition for backend and frontend
+## Definition for backend
     {
         "id": "piece_1",                           //Use any id for identification
         "type": "piece_v1",
@@ -14,6 +14,20 @@ TODO
             "containerId": "pieceContainer_1",
             "index": 5,                            //Index of the field in the pieceContainer
             "byPlayers": [0]                       //playerIndices who may move this piece
+        }, ...]
+    }
+
+## Definition for frontend
+    {
+        "id": "piece_1",                           //Use any id for identification
+        "type": "piece_v1",
+        "parent_id": "pieceContainer_1_12",        //containerId_positionIndex
+        "image": "images/piece.png",
+        "model": "models/piece.pbj",
+        "clickable": true,                     
+        "canBeAttachedTo": [{
+            "containerId": "pieceContainer_1",
+            "index": 5                            //Index of the field in the pieceContainer
         }, ...]
     }
 
