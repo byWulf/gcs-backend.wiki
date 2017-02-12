@@ -3,7 +3,7 @@
     {
         "action": "event",
         "event": "element.moved",
-        "elementId": "foobar",
+        "id": "foobar",
         "toContainerId": "playerContainer_1",
         "duration": 500                          //speed of the animation
     }
