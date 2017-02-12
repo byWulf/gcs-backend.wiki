@@ -12,8 +12,6 @@ There are different types:
 
 ## Definition for backend and frontend
     {
-        "id": "matrixContainer_1",
-        "parent_id": "roundTableContainer_1_playerContainer_0",
         "tileSize": 5,
         "tileForm": "square" //square, hexagonal, triangular
     }
