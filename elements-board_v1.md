@@ -1,11 +1,10 @@
-# Elements: board
+# Elements: board_v1
 ## Description
 This symbolizes a game board with a background image.
 
 ## Definition for backend and frontend
     {
         "id": "board_1",             //Use any id for identification
-        "type": "board_v1",
         "parent_id": "centerContainer",
         "image": "images/board.png"
     }
