@@ -6,8 +6,6 @@ There may only be one cardFanContainer for each player.
 
 ## Definition for backend and frontend
     {
-        "id": "cardFanContainer_1",             //Use any id for identification
-        "parent_id": "playerContainer_0",
         "inverted": false                      //true, if the player must not know the front sides, but all other players
     }
 
