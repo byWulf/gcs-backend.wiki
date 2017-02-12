@@ -3,7 +3,9 @@
 A flat list of cards lying on the table.
 
 ## Definition for backend and frontend
-    {}
+    {
+        
+    }
 
 ## Events
 * [element.added](events-element.added)  
