@@ -3,7 +3,7 @@
     {
         "action": "event",
         "event": "piece.permissionsChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "clickableFor": [0],                        //players who may do a click action
         "canBeAttachedTo": [{
             "containerId": "pieceContainer_1",
@@ -16,7 +16,7 @@
     {
         "action": "event",
         "event": "piece.permissionsChanged",
-        "elementId": "foobar",
+        "id": "foobar",
         "clickable": true,                     
         "canBeAttachedTo": [{
             "containerId": "pieceContainer_1",
