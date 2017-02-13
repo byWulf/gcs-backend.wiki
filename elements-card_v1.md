@@ -12,7 +12,7 @@ TODO
         "frontVisibleFor": [0,1,3],   //player indizes, who may knwo the front side 
         "clickableFor": [0]           //players who may do a click action
         "canBeAttachedTo": [{
-            "containerId": "cardList_1",
+            "containerId": "cardList1",
             "order": 5,
             "byPlayers": [0]
         }, ...]
@@ -27,7 +27,7 @@ TODO
         "rotation": 0,                //for turning the card on the side, use f.e. 90
         "clickable": true,          
         "canBeAttachedTo": [{
-            "containerId": "cardList_1",
+            "containerId": "cardList1",
             "order": 5
         }, ...]
     }
