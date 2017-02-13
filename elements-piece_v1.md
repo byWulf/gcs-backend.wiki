@@ -8,8 +8,7 @@ TODO
         "model": "models/piece.pbj",
         "clickableFor": [0]                        //players who may do a click action
         "canBeAttachedTo": [{
-            "containerId": "pieceContainer_1",
-            "index": 5,                            //Index of the field in the pieceContainer
+            "containerId": "pieceContainerId_1",   //pieceContainer + _ + index of the field
             "byPlayers": [0]                       //playerIndices who may move this piece
         }, ...]
     }
