@@ -40,7 +40,7 @@ The following forms are currently implemented:
 ## Definition for backend
     {
         "form": "cube",
-        "sides": [                    //optional, use it for using own display values instead of the default ones
+        "sides": [                  
             "image/diceSide1.png", 
             "image/diceSide2.png", 
             "image/diceSide3.png", 
