@@ -4,27 +4,27 @@ These are the available elements for making games. The game base has to send the
 The element types are versionized, so when new features are needed in an element, the version number must be incremented and all frontends and gamebases must implement the new specification. For this reason, the version shouldn't change too often, so please save feature requests and implement them all at once.
 
 ## Base
-[centerContainer](elements-centerContainer)  
-[playerContainer](elements-playerContainer)  
-[packageContainer](elements-packageContainer)  
+[centerContainer](elements-centerContainer_v1)  
+[playerContainer](elements-playerContainer_v1)  
+[packageContainer](elements-packageContainer_v1)  
 
 ## Containers
-[splittedContainer](elements-splittedContainer)  
-[matrixContainer](elements-matrixContainer)  
-[pieceContainer](elements-pieceContainer)  
-[cardListContainer](elements-cardListContainer)  
-[cardStackContainer](elements-cardStackContainer)  
-[cardFanContainer](elements-cardFanContainer)  
-[board](elements-board)  
+[splittedContainer](elements-splittedContainer_v1)  
+[matrixContainer](elements-matrixContainer_v1)  
+[pieceContainer](elements-pieceContainer_v1)  
+[cardListContainer](elements-cardListContainer_v1)  
+[cardStackContainer](elements-cardStackContainer_v1)  
+[cardFanContainer](elements-cardFanContainer_v1)  
+[board](elements-board_v1)  
 
 ## Game material
-[dice](elements-dice)  
-[piece](elements-piece)  
-[tile](elements-tile)  
-[card](elements-card)  
+[dice](elements-dice_v1)  
+[piece](elements-piece_v1)  
+[tile](elements-tile_v1)  
+[card](elements-card_v1)  
 
 ## Interaction
-[button](elements-button)  
+[button](elements-button_v1)  
 
 ## Decoration
-[object](elements-object)  
+[object](elements-object_v1)  
