@@ -1,8 +1,10 @@
 # GameCentralStation - Backend
 Welcome to the gcs-backend wiki!
 
-## Communication between Game and Backend
+## General
 * [Elements](elements)
+
+## Communication between Game and Backend
 * [Events](events)
 * [Methods](methods)
 
