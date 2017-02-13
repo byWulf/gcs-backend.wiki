@@ -18,10 +18,7 @@ TODO
         "image": "images/piece.png",
         "model": "models/piece.pbj",
         "clickable": true,                     
-        "canBeAttachedTo": [{
-            "containerId": "pieceContainer_1",
-            "index": 5                            //Index of the field in the pieceContainer
-        }, ...]
+        "canBeAttachedTo": ["pieceContainerId_1", ...]
     }
 
 ## Events
