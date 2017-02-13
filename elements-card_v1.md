@@ -8,7 +8,7 @@ TODO
         "frontImage": "images/foobar.png", 
         "backImage": "images/card.png", 
         "side": "front",              //"front", "back"
-        "rotation": 0,                //for turning the card on the side, use f.e. 90
+        "rotation": 0,                //for turning the card on the side, use f.e. 90. Must be >= 0 and < 360
         "frontVisibleFor": [0,1,3],   //player indizes, who may knwo the front side 
         "clickableFor": [0]           //players who may do a click action
         "canBeAttachedTo": [{
