@@ -2,6 +2,8 @@
 ## Definition
     {
         "action": "event",
-        "event": "element.removed",
-        "id": "foobarContainer_1"
+        "data": {
+            "event": "element.removed",
+            "id": "foobarContainer_1"
+        }
     }
