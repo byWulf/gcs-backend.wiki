@@ -4,9 +4,9 @@ These are the available elements for making games. The game base has to send the
 The element types are versionized, so when new features are needed in an element, the version number must be incremented and all frontends and gamebases must implement the new specification. For this reason, the version shouldn't change too often, so please save feature requests and implement them all at once.
 
 ## Base
-[centerContainer](elements-centerContainer_v1)  
-[playerContainer](elements-playerContainer_v1)  
-[packageContainer](elements-packageContainer_v1)  
+[centerContainer](elements-centerContainer)  
+[playerContainer](elements-playerContainer)  
+[packageContainer](elements-packageContainer)  
 
 ## Containers
 [splittedContainer](elements-splittedContainer_v1)  
