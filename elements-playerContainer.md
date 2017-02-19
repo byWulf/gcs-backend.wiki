@@ -4,7 +4,17 @@ This is always existing and doesn't have to be created. The playerContainers are
 
 ![roundTableContainer.png](https://github.com/byWulf/gcs-backend/blob/master/wiki/elements/roundTableContainer.png)
 
-If you want to attach elements to a playerContainer, use "playerContainer" as the id and `{"index": x}` as data, where `x` is the index of the player (f.e. `"parent": {"id": "playerContainer", "data": {"index": 3}}` for the fourth player).
+## Definition for use as parent
+    {
+        ...
+        "parent": {
+            "id": "playerContainer", 
+            "data": {
+                "index": 1             //Second player
+            }
+        }
+        ...
+    }
 
 ## Definition
 _none_
