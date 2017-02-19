@@ -6,6 +6,15 @@ The centerContainer is in the middle of the table and handles shared game materi
 
 If you want to attach elements to the centerContainer, use "centerContainer" as id.
 
+## Definition for use as parent
+    {
+        ...
+        "parent": {
+            "id": "centerContainer"
+        }
+        ...
+    }
+
 ## Definition
 _none_
 
