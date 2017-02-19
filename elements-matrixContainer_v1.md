@@ -10,6 +10,19 @@ There are different types:
 ### Triangular
 ![matrixContainer_triangular.png](https://github.com/byWulf/gcs-backend/blob/master/wiki/elements/matrixContainer_triangular.png)
 
+## Definition for use as parent
+    {
+        ...
+        "parent": {
+            "id": "foobar",         //id of this element
+            "data": {
+                "x": -1,          
+                "y": 2          
+            }
+        }
+        ...
+    }
+
 ## Definition for backend and frontend
     {
         "tileForm": "square" //square, hexagonal, triangular
