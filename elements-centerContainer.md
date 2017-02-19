@@ -4,7 +4,7 @@ The centerContainer is in the middle of the table and handles shared game materi
 
 ![roundTableContainer.png](https://github.com/byWulf/gcs-backend/blob/master/wiki/elements/roundTableContainer.png)
 
-If you want to attach elements to the centerContainer, use "centerContainer" as `"parent_id"`.
+If you want to attach elements to the centerContainer, use "centerContainer" as id.
 
 ## Definition
 _none_
