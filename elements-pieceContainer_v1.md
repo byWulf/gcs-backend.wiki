@@ -2,6 +2,18 @@
 ## Description
 A piece container handles the possible positions of the pieces.
 
+## Definition for use as parent
+    {
+        ...
+        "parent": {
+            "id": "foobar",         //id of this element
+            "data": {
+                "index": 5
+            }
+        }
+        ...
+    }
+
 ## Definition for backend and frontend
     {
         "positions": [{
