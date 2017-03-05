@@ -5,7 +5,7 @@
         "data": {
             "event": "element.moved",
             "id": "foobar",
-            "container": {
+            "parent": {
                "id": "playerContainer",
                "data": {"index": 2}                  //Optional, depends on the element
             },
