@@ -16,12 +16,14 @@ The element types are versionized, so when new features are needed in an element
 [cardStackContainer](elements-cardStackContainer_v1)  
 [cardFanContainer](elements-cardFanContainer_v1)  
 [board](elements-board_v1)  
+[hiddenContainer](elements-hiddenContainer_v1)
 
 ## Game material
 [dice](elements-dice_v1)  
 [piece](elements-piece_v1)  
 [tile](elements-tile_v1)  
 [card](elements-card_v1)  
+[money](elements-money_v1)
 
 ## Interaction
 [button](elements-button_v1)  
